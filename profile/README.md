@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SIP-AI-Task-Force/.github/refs/heads/main/assets/banner.png" height="400px">
+  <img src="https://raw.githubusercontent.com/SIP-AI-Task-Force/.github/refs/heads/main/assets/120363432288496237_g_us-3EB074599D7562FA3D0106.jpg" height="400px">
 </div>
 
 <h1 align="center"> SIMS Neo </h1>
