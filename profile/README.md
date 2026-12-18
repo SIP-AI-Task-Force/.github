@@ -34,6 +34,6 @@
   <summary align="center">Discover More</summary>
 
 ## System Architecture
-![System Architecture](https://raw.githubusercontent.com/SIP-AI-Task-Force/.github/refs/heads/main/assets/system-architecture.png)
+![System Architecture](https://raw.githubusercontent.com/SIP-AI-Task-Force/.github/refs/heads/main/assets/sims-neo-architecture.png)
 
 </details>
