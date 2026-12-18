@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/SIP-AI-Task-Force/.github/refs/heads/main/assets/banner.png" height="400px">
 </div>
 
-<h1 align="center"> Project Name: Short Tagline </h1>
+<h1 align="center"> SIMS Neo </h1>
 
 <p align="center">
   Team ID | Program Name
