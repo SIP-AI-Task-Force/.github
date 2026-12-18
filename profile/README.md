@@ -10,9 +10,9 @@
 
 <h2 align="center"> About SIMS Neo </h2>
 
-<p>SIMS Neo merupakan platform operasional internal berbasis kecerdasan buatan (AI) yang dirancang untuk meningkatkan efisiensi proses bisnis, memusatkan pengelolaan data, dan memperkuat kolaborasi antar-departemen. Platform ini mengintegrasikan pengelolaan karyawan, absensi, timesheet, aset, ticketing, proses Sales dan Presales, manajemen proyek, serta pemantauan penagihan dalam satu ekosistem digital yang dilengkapi Role-Based Access Control (RBAC) dan alur persetujuan terstruktur.</p>
+<p>SIMS Neo adalah platform internal berbasis AI untuk mengefisienkan proses, memusatkan data, dan memperkuat kolaborasi. Fitur: karyawan, absensi, timesheet, aset, ticketing, Sales/Presales, proyek, penagihan, RBAC, dan approval.</p>
 
-<p>Dikembangkan menggunakan React, TypeScript, Tailwind CSS, shadcn/ui, dan Supabase, SIMS Neo dirancang untuk memanfaatkan AI Agent dan integrasi Google Workspace guna mendukung pencarian informasi bisnis, pemrosesan dokumen, otomatisasi alur kerja, serta interaksi cerdas melalui aplikasi web dan Google Chat. Dengan arsitektur modular yang mengutamakan keamanan, skalabilitas, dan integritas data, SIMS Neo bertujuan mendukung transformasi digital serta meningkatkan produktivitas operasional perusahaan.</p>
+<p>Dibangun dengan React, TypeScript, Tailwind CSS, shadcn/ui, dan Supabase. AI Agent serta Google Workspace mendukung pencarian, dokumen, otomatisasi, dan interaksi via web atau Google Chat. Arsitektur modular menjaga keamanan data.</p>
 
 <h2 align="center"> Team Members </h2>
 
