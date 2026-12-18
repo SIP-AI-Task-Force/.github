@@ -5,7 +5,7 @@
 <h1 align="center"> SIMS Neo </h1>
 
 <p align="center">
-  Team ID | Program Name
+  SIP AI Task Force
 </p>
 
 <h2 align="center"> About Project Name </h2>
